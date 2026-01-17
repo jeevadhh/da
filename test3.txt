@@ -1,1 +1,2 @@
 Line 1 : created on master
+Line 2: tip from feature (commit one)
